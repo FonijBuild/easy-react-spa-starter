@@ -26,7 +26,7 @@ function DashboardPage() {
   );
 
   useDocumentMeta({
-    title: `Dashboard — ${siteConfig.name}`,
+    title: `Dashboard | ${siteConfig.name}`,
     description:
       "Example application route with prefetched and validated data.",
   });

@@ -1,6 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-import { Link } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowRight,
   Boxes,
@@ -9,7 +7,6 @@ import {
   WandSparkles,
 } from "lucide-react";
 
-import { Badge } from "@/shared/components/ui/badge";
 import { buttonVariants } from "@/shared/components/ui/button";
 import {
   Card,
@@ -64,7 +61,6 @@ function LandingPage() {
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,color-mix(in_oklab,var(--primary)_18%,transparent),transparent_40%)]" />
         <Container className="relative py-20 sm:py-28 lg:py-32">
           <div className="max-w-3xl">
-            <Badge>AI-first · production-capable foundation</Badge>
             <h1 className="mt-6 text-4xl font-bold tracking-tight text-balance sm:text-6xl">
               Build scalable React SPAs without rebuilding the foundation every
               time.

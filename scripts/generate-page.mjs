@@ -63,7 +63,7 @@ await Promise.all([
 
 await writeFile(
   pageFile,
-  `import { Card, CardContent } from '@/shared/components/ui/card'\nimport { Container } from '@/shared/components/ui/container'\nimport { PageHeader } from '@/shared/components/ui/page-header'\nimport { useDocumentMeta } from '@/shared/hooks/use-document-meta'\n\nexport function ${pascalName}Page() {\n  useDocumentMeta({\n    title: '${title} — Easy Starter React',\n    description: '${title} page.',\n  })\n\n  return (\n    <Container className="py-10">\n      <PageHeader\n        title="${title}"\n        description="Replace this starter content with the page design."\n      />\n      <Card className="mt-8">\n        <CardContent className="p-6">New ${title} page</CardContent>\n      </Card>\n    </Container>\n  )\n}\n`,
+  `import { Card, CardContent } from '@/shared/components/ui/card'\nimport { Container } from '@/shared/components/ui/container'\nimport { PageHeader } from '@/shared/components/ui/page-header'\nimport { useDocumentMeta } from '@/shared/hooks/use-document-meta'\n\nexport function ${pascalName}Page() {\n  useDocumentMeta({\n    title: '${title} | Easy Starter React',\n    description: '${title} page.',\n  })\n\n  return (\n    <Container className="py-10">\n      <PageHeader\n        title="${title}"\n        description="Replace this starter content with the page design."\n      />\n      <Card className="mt-8">\n        <CardContent className="p-6">New ${title} page</CardContent>\n      </Card>\n    </Container>\n  )\n}\n`,
 );
 
 await writeFile(

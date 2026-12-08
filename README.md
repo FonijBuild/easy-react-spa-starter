@@ -1,66 +1,66 @@
 <div align="center">
 
-# Easy Vite React SPA Starter
+# Easy React SPA Starter
 
-**A production-capable Vite + React foundation for fast, API-driven single-page applications.**
+**Production-capable Vite + React starter for API-driven single-page applications.**
 
 [![Use this template](https://img.shields.io/badge/use%20this%20template-2EA44F?logo=github&logoColor=white)](https://github.com/FonijBuild/easy-vite-react-spa-starter/generate)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
-![Status: Foundation](https://img.shields.io/badge/status-foundation-F59E0B)
+[![Live Demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-222222?logo=githubpages&logoColor=white)](https://fonijbuild.github.io/easy-react-spa-starter/)
+
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white) ![pnpm](https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=white)
 
-[Documentation](https://github.com/FonijBuild/fonij-docs) · [Discussions](https://github.com/orgs/FonijBuild/discussions) · [Issues](https://github.com/FonijBuild/easy-vite-react-spa-starter/issues)
+[Contribute](https://github.com/FonijBuild/.github/blob/main/CONTRIBUTING.md) . [Discussions](https://github.com/orgs/FonijBuild/discussions) · [Issues](https://github.com/FonijBuild/easy-react-spa-starter/issues)
 
 </div>
 
 > “What do we build for, if not to lessen each other’s hardship?”
 
-> [!IMPORTANT]
-> This repository is currently in the **foundation stage**. Do not treat it as production-ready until the first stable release.
-
 ## Best for
 
-- Dashboards and internal tools
-- Authenticated client-side products
-- Frontends backed by Django or another external API
-- Embedded and operational web applications
+✅ Dashboards and internal tools
 
-**Not for:** SEO-heavy public sites or applications that require significant server-rendered web behavior.
+✅ SaaS and authenticated web applications
 
-## Baseline
+✅ API-driven frontends with dedicated backends
 
-- Vite, React, TypeScript, and typed routing
-- Feature-oriented application structure
-- API, query, form, environment, and error boundaries
-- Theme, i18n, testing, and CI foundations
-- AI-agent rules, specs, and architecture documentation
+✅ Interactive client-side applications
+
+**Not for:** SEO-heavy websites, Content-driven websites, Applications requiring server-side rendering
+
+## Features
+
+- Feature-oriented application architecture
+- Type-safe file-based routing with TanStack Router
+- Server state management with TanStack Query
+- Centralized HTTP client and API error handling
+- Schema and environment validation with Zod
+- Reusable UI components with Tailwind CSS
+- Light and dark themes
+- Internationalization with i18next
+- Global loading, error, and 404 states
+- Page-level SEO metadata
+- Strict TypeScript and Biome formatting and linting
+- Static builds for flexible deployment
+- Spec-driven AI agent guidelines (`AGENTS.md`)
 
 ## Quick start
 
-Preferred:
+**Using Fonij CLI (recommended):**
 
 ```bash
-fonij create my-product
+npx @fonijbuild/cli create my-docs
 ```
 
-Direct template use:
+**Using GitHub CLI:**
 
 ```bash
-gh repo create my-product --template FonijBuild/easy-vite-react-spa-starter --private --clone
+gh repo create my-product \
+  --template FonijBuild/easy-react-spa-starter \
+  --private --clone
+
 cd my-product
 cp .env.example .env
 pnpm install
 pnpm dev
 ```
-
-## Project contract
-
-- `.fonij/starter.json` describes this foundation to Fonij.
-- `AGENTS.md` defines repository rules for AI coding agents.
-- `specs/` contains implementation-ready feature specifications.
-- `docs/` contains architecture and repository-specific guidance.
-- Keep quality checks green before merging changes.
-
-## Contributing
-
-Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before contributing. Security issues must follow [`SECURITY.md`](SECURITY.md).
