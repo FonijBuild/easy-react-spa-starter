@@ -1,16 +1,16 @@
 <div align="center">
 
-# Easy React SPA Starter
+# Easy React Starter
 
 **Production-capable Vite + React starter for API-driven single-page applications.**
 
-[![Use this template](https://img.shields.io/badge/use%20this%20template-2EA44F?logo=github&logoColor=white)](https://github.com/FonijBuild/easy-vite-react-spa-starter/generate)
+[![Use this template](https://img.shields.io/badge/use%20this%20template-2EA44F?logo=github&logoColor=white)](https://github.com/FonijBuild/easy-vite-react-starter/generate)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
-[![Live Demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-222222?logo=githubpages&logoColor=white)](https://fonijbuild.github.io/easy-react-spa-starter/)
+[![Live Demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-222222?logo=githubpages&logoColor=white)](https://fonijbuild.github.io/easy-react-starter/)
 
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white) ![pnpm](https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=white)
 
-[Contribute](https://github.com/FonijBuild/.github/blob/main/CONTRIBUTING.md) . [Discussions](https://github.com/orgs/FonijBuild/discussions) · [Issues](https://github.com/FonijBuild/easy-react-spa-starter/issues)
+[Contribute](https://github.com/FonijBuild/.github/blob/main/CONTRIBUTING.md) . [Discussions](https://github.com/orgs/FonijBuild/discussions) · [Issues](https://github.com/FonijBuild/easy-react-starter/issues)
 
 </div>
 
@@ -49,14 +49,14 @@
 **Using Fonij CLI (recommended):**
 
 ```bash
-npx @fonijbuild/cli create my-docs
+npx @fonijbuild/cli create my-product
 ```
 
 **Using GitHub CLI:**
 
 ```bash
 gh repo create my-product \
-  --template FonijBuild/easy-react-spa-starter \
+  --template FonijBuild/easy-react-starter \
   --private --clone
 
 cd my-product
